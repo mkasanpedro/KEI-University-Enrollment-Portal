@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box; /* Right-side fix [cite: 108] */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+  font-family: sans-serif;
+}
+
+.dashboard-wrapper {
+  background-color: #ffffff;
+  width: 95%;
+  max-width: 1080px;
+  border-radius: 8px;
+  border-top: 15px solid #800000;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+
+header {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 30px;
+  text-align: center;
+  border-bottom: 5px solid #800000;
+}
+
+form { padding: 40px; }
+
+fieldset {
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4-column professional grid  */
+  gap: 20px;
+}
+
+legend {
+  font-weight: 800;
+  color: #800000;
+  padding: 0 10px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.col-4 { grid-column: span 4; }
+.col-2 { grid-column: span 2; }
+.col-1 { grid-column: span 1; }
+
+/* Keep textboxes aligned horizontally even with long labels */
+.input-group { 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: flex-end; 
+}
+
+/* Forces labels into a single line to maintain vertical alignment */
+label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #555;
+  text-transform: uppercase;
+  white-space: nowrap; 
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  width: 100%;
+}
+
+input:focus, select:focus {
+  border-color: #800000;
+  outline: 2px solid rgba(128,0,0,0.1); /* Focus highlight [cite: 139] */
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  height: 40px;
+}
+
+.no-wrap-text {
+  white-space: nowrap; 
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #800000;
+  color: white;
+  padding: 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-btn:hover { background-color: #000000; }
